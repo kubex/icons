@@ -1,8 +1,8 @@
 @font-face {
   font-family: "icons";
-  src: url("./icons.ttf?b431aeb5c7db50db22babb353e8be5fd") format("truetype"),
-url("./icons.woff2?b431aeb5c7db50db22babb353e8be5fd") format("woff2"),
-url("./icons.woff?b431aeb5c7db50db22babb353e8be5fd") format("woff");
+  src: url("./icons.ttf?d13fad05a470b552c8718b451b6b3d7a") format("truetype"),
+url("./icons.woff2?d13fad05a470b552c8718b451b6b3d7a") format("woff2"),
+url("./icons.woff?d13fad05a470b552c8718b451b6b3d7a") format("woff");
 }
 
 i[class^="icon"] {
